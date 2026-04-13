@@ -31,8 +31,11 @@ function Navbar() {
           </div>
 
           <div className='flex items-center gap-8'>
-            <div className='flex gap-6'>
-
+            
+            <div className='flex gap-6 font-medium'>
+              <Link to='/produtos' className='hover:text-blue-300 cursor-pointer transition-colors'>
+                Produtos
+              </Link>
               <Link to='/categorias' className='hover:text-blue-300 cursor-pointer transition-colors'>
                 Categorias
               </Link>
