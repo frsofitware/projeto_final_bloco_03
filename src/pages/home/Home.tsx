@@ -1,9 +1,10 @@
+import { Link } from 'react-router-dom';
 import imagemFarmacia from '../../assets/farmaceutica.png';
 
 function Home() {
   return (
     <>
-      <div className="bg-cyan-100 flex justify-center min-h-[50vh] items-center">
+      <div className="bg-cyan-100 flex justify-center min-h-[80vh] items-center">
         
         <div className='container grid grid-cols-2 w-full max-w-5xl px-8'>
           
@@ -16,9 +17,13 @@ function Home() {
             </p>
 
             <div className="flex justify-center mt-2">
-              <button className='rounded bg-indigo-800 text-white py-2 px-6 hover:bg-indigo-900 transition-colors'>
-                Cadastrar Produto
-              </button>
+
+              <Link 
+                to="/categorias" 
+                className='rounded bg-indigo-800 text-white py-2 px-6 hover:bg-indigo-900 transition-colors'
+              >
+                Ver Categorias
+              </Link>
             </div>
           </div>
 

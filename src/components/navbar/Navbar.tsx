@@ -9,7 +9,6 @@ function Navbar() {
         
         <div className="container flex justify-between items-center text-lg mx-8">
           
-
           <Link to="/home" className="flex items-center cursor-pointer hover:opacity-80 transition-opacity">
             <img 
               src={logoFarmacia} 
@@ -17,7 +16,6 @@ function Navbar() {
               className="h-12" 
             />
           </Link>
-
 
           <div className="flex-1 flex justify-center px-12">
             <div className="relative w-full max-w-2xl">
@@ -32,11 +30,15 @@ function Navbar() {
             </div>
           </div>
 
-
           <div className='flex items-center gap-8'>
             <div className='flex gap-6'>
-              <div className='hover:text-blue-300 cursor-pointer transition-colors'>Categorias</div>
-              <div className='hover:text-blue-300 cursor-pointer transition-colors'>Cadastrar Categoria</div>
+
+              <Link to='/categorias' className='hover:text-blue-300 cursor-pointer transition-colors'>
+                Categorias
+              </Link>
+              <Link to='/cadastrarcategoria' className='hover:text-blue-300 cursor-pointer transition-colors'>
+                Cadastrar Categoria
+              </Link>
             </div>
 
             <div className="flex gap-5">
